@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jayusop · macOS 프로그램 모음</title>
+<meta name="description" content="jayusop이 만든 macOS 앱, 오디오 플러그인, 터미널 프로그램 모음 — Audio Mixer, MDIR, Tab Player, TabViewer, Zipper, Onyx Rig, SilkReed Sax, SoundCompas, Tablarion, mdir-cli.">
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --text:#1d1f23; --muted:#5f6670; --line:#e3e6ea; --accent:#2f6fde; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#121417; --card:#1b1e23; --text:#eceef1; --muted:#9aa2ad; --line:#2a2f36; --accent:#6ea2ff; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif; }
+  header, main, footer { max-width:1040px; margin:0 auto; padding-left:24px; padding-right:24px; }
+  header { padding-top:64px; padding-bottom:12px; }
+  header h1 { margin:0 0 8px; font-size:2rem; letter-spacing:-.02em; }
+  header p { margin:0; color:var(--muted); }
+  section { margin-top:36px; }
+  section h2 { margin:0 0 14px; font-size:1.2rem; display:flex; align-items:center; gap:8px; }
+  .count { font-size:.75rem; font-weight:500; color:var(--muted); border:1px solid var(--line); border-radius:99px; padding:0 8px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px; }
+  .card { display:flex; gap:16px; align-items:flex-start; padding:20px; background:var(--card); border:1px solid var(--line); border-radius:14px; color:inherit; text-decoration:none; transition:border-color .15s, transform .15s; }
+  .card:hover, .card:focus-visible { border-color:var(--accent); transform:translateY(-2px); outline:none; }
+  .card img { flex:none; border-radius:14px; }
+  .body { min-width:0; }
+  h3 { margin:0; font-size:1.05rem; }
+  .card p { margin:6px 0 10px; color:var(--muted); font-size:.92rem; }
+  .repo { font-size:.82rem; color:var(--accent); word-break:break-all; }
+  footer { padding-top:48px; padding-bottom:48px; color:var(--muted); font-size:.85rem; }
+  footer a { color:var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <h1>macOS 프로그램 모음</h1>
+  <p>macOS 앱, 오디오 플러그인, 터미널 프로그램입니다. 카드를 누르면 각 프로그램의 GitHub 저장소(설명·다운로드)로 이동합니다.</p>
+</header>
+<main>
+  <section>
+    <h2>macOS 앱 <span class="count">5</span></h2>
+    <div class="grid">
+      <a class="card" href="https://github.com/jayusop/Audio-Mixer" target="_blank" rel="noopener">
+        <img src="https://jayusop.github.io/Audio-Mixer/icon.png" alt="" width="64" height="64" loading="lazy" onerror="this.style.visibility='hidden'">
+        <div class="body">
+          <h3>Audio Mixer</h3>
+          <p>macOS 메뉴 막대 오디오 믹서 · 앱별 볼륨 · 이퀄라이저 · AutoEQ</p>
+          <span class="repo">github.com/jayusop/Audio-Mixer →</span>
+        </div>
+      </a>
+      <a class="card" href="https://github.com/jayusop/mdir" target="_blank" rel="noopener">
+        <img src="https://jayusop.github.io/mdir/assets/icon.png" alt="" width="64" height="64" loading="lazy" onerror="this.style.visibility='hidden'">
+        <div class="body">
+          <h3>MDIR</h3>
+          <p>DOS Mdir 스타일의 macOS 듀얼 패널 파일 관리자 (GUI)</p>
+          <span class="repo">github.com/jayusop/mdir →</span>
+        </div>
+      </a>
+      <a class="card" href="https://github.com/jayusop/TabPlayer" target="_blank" rel="noopener">
+        <img src="https://jayusop.github.io/TabPlayer/icon.png" alt="" width="64" height="64" loading="lazy" onerror="this.style.visibility='hidden'">
+        <div class="body">
+          <h3>Tab Player</h3>
+          <p>Guitar Pro 파일을 열어 보고, 듣고, 연습하고, 편집하는 기타 타브 플레이어</p>
+          <span class="repo">github.com/jayusop/TabPlayer →</span>
+        </div>
+      </a>
+      <a class="card" href="https://github.com/jayusop/Tab-Viewer" target="_blank" rel="noopener">
+        <img src="https://jayusop.github.io/Tab-Viewer/icon.png" alt="" width="64" height="64" loading="lazy" onerror="this.style.visibility='hidden'">
+        <div class="body">
+          <h3>TabViewer</h3>
+          <p>macOS용 Guitar Pro 악보 뷰어 · 재생 · 편집 · PDF 내보내기</p>
+          <span class="repo">github.com/jayusop/Tab-Viewer →</span>
+        </div>
+      </a>
+      <a class="card" href="https://github.com/jayusop/Zipper" target="_blank" rel="noopener">
+        <img src="https://jayusop.github.io/Zipper/assets/icon.png" alt="" width="64" height="64" loading="lazy" onerror="this.style.visibility='hidden'">
+        <div class="body">
+          <h3>Zipper</h3>
+          <p>macOS 압축 프로그램 · ZIP·7Z 만들기 · RAR·EGG·ALZ 풀기 · 한글 파일명 깨짐 방지</p>
+          <span class="repo">github.com/jayusop/Zipper →</span>
+        </div>
+      </a>
+    </div>
+  </section>
+  <section>
+    <h2>오디오 플러그인 <span class="count">4</span></h2>
+    <div class="grid">
+      <a class="card" href="https://github.com/jayusop/OnyxRig" target="_blank" rel="noopener">
+        <img src="https://jayusop.github.io/OnyxRig/icon.png" alt="" width="64" height="64" loading="lazy" onerror="this.style.visibility='hidden'">
+        <div class="body">
+          <h3>Onyx Rig</h3>
+          <p>macOS 기타 멀티 이펙트 플러그인 · VST3 · AU · Standalone</p>
+          <span class="repo">github.com/jayusop/OnyxRig →</span>
+        </div>
+      </a>
+      <a class="card" href="https://github.com/jayusop/SilkReedSax" target="_blank" rel="noopener">
+        <img src="https://jayusop.github.io/SilkReedSax/assets/icon.png" alt="" width="64" height="64" loading="lazy" onerror="this.style.visibility='hidden'">
+        <div class="body">
+          <h3>SilkReed Sax</h3>
+          <p>소프라노·알토·테너 색소폰만을 위해 만든 가상악기 · VST3 / AU / Standalone</p>
+          <span class="repo">github.com/jayusop/SilkReedSax →</span>
+        </div>
+      </a>
+      <a class="card" href="https://github.com/jayusop/SoundCompas" target="_blank" rel="noopener">
+        <img src="https://jayusop.github.io/SoundCompas/assets/icon.png" alt="" width="64" height="64" loading="lazy" onerror="this.style.visibility='hidden'">
+        <div class="body">
+          <h3>SoundCompas</h3>
+          <p>Roland Sound Canvas SC-8850을 모티프로 만든 64파트 GS/GM2 사운드 모듈</p>
+          <span class="repo">github.com/jayusop/SoundCompas →</span>
+        </div>
+      </a>
+      <a class="card" href="https://github.com/jayusop/Tablarion" target="_blank" rel="noopener">
+        <img src="https://jayusop.github.io/Tablarion/icon.png" alt="" width="64" height="64" loading="lazy" onerror="this.style.visibility='hidden'">
+        <div class="body">
+          <h3>Tablarion</h3>
+          <p>Guitar Pro 악보를 연주하는 macOS 가상 악기 · VST3 / AU / Standalone</p>
+          <span class="repo">github.com/jayusop/Tablarion →</span>
+        </div>
+      </a>
+    </div>
+  </section>
+  <section>
+    <h2>터미널 프로그램 <span class="count">1</span></h2>
+    <div class="grid">
+      <a class="card" href="https://github.com/jayusop/mdir-cli" target="_blank" rel="noopener">
+        <img src="https://jayusop.github.io/mdir-cli/assets/icon.png" alt="" width="64" height="64" loading="lazy" onerror="this.style.visibility='hidden'">
+        <div class="body">
+          <h3>mdir-cli</h3>
+          <p>macOS 터미널용 MDIR 스타일 듀얼 패널 파일 관리자</p>
+          <span class="repo">github.com/jayusop/mdir-cli →</span>
+        </div>
+      </a>
+    </div>
+  </section>
+</main>
+<footer>© jayusop · <a href="https://github.com/jayusop/">github.com/jayusop</a></footer>
+</body>
+</html>
